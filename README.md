@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Srinivas 👋
 
-<!--
-**srinivasnaidu09-SE/srinivasnaidu09-SE** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Engineer** — backend & platform systems, moving toward ML/MLOps.
 
-Here are some ideas to get you started:
+I build resilient, scalable backend services and the infrastructure that runs them:
+microservices, event-driven pipelines, containers, and CI/CD. Recently I've been
+bringing that same production discipline to machine learning — training models,
+serving them behind APIs, and shipping them in containers.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Currently focused on: **MLOps / ML platform** work — where solid engineering meets ML
+- 🧰 Comfortable across the stack: backend, cloud, DevOps, and data
+- 🎓 M.S. in Data Science, Maryville University of Saint Louis
+
+### Tech I work with
+
+**Languages** — Python · Java · JavaScript / TypeScript · SQL · Bash
+
+**Backend** — Spring Boot · Node.js / Express · FastAPI · REST APIs · Kafka
+
+**Cloud & DevOps** — AWS · Docker · Kubernetes · GitLab CI/CD · Jenkins · GitHub Actions · Terraform
+
+**Data & ML** — pandas · scikit-learn · PySpark · LangChain / OpenAI API
+
+**Observability** — Prometheus · Grafana · ELK
+
+### Featured project
+
+**[COVID-19 Tweet Sentiment Service](https://github.com/srinivasnaidu09-SE/covid-sentiment-service)** —
+an end-to-end NLP classifier taken all the way to production: trained model →
+FastAPI endpoint → Docker → GitHub Actions CI. Shows the full path from
+notebook to deployable service.
+
+---
+
+📫 Reach me: **srinivasnaidun09@gmail.com**
